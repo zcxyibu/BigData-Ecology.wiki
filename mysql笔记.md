@@ -1,0 +1,17 @@
+### 初始化
+scripts/mysql_install_db --defaults-file=/home/rhino/mysql-5.6.25-linux-x86_64/my.cnf --datadir=/home/rhino/mysql-5.6.25-linux-x86_64/mydata --basedir=/home/rhino/mysql-5.6.25-linux-x86_64
+### 启动
+nohup bin/mysqld_safe --defaults-file=/home/rhino/mysql-5.6.25-linux-x86_64/my.cnf  --user=rhino &
+### 登录
+bin/mysql -h0 -urhino -prhino -P3306
+bin/mysql --socket=/home/rhino/mysql-5.7.27-aarch64/mydata/tmp/mysql.sock -urhino -prhino@34#$
+### 当前时间的减30天，返回前19位
+select left(DATE_SUB(NOW(),INTERVAL 30 DAY),19)  
+### 创建rhino用户
+`CREATE USER 'rhino'@'%' IDENTIFIED BY 'rhino@34#$';`
+`GRANT ALL PRIVILEGES ON *.* TO 'rhino'@'%' IDENTIFIED BY 'rhino@34#$' WITH GRANT OPTION;`
+`GRANT ALL PRIVILEGES ON *.* TO 'root'@'%' IDENTIFIED BY 'root@34#$' WITH GRANT OPTION;`
+`delete from mysql.user where user='';`
+`flush privileges;`
+### python调用mysql
+
