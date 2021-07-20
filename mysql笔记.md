@@ -8,10 +8,10 @@ bin/mysql --socket=/home/rhino/mysql-5.7.27-aarch64/mydata/tmp/mysql.sock -urhin
 ### 当前时间的减30天，返回前19位
 select left(DATE_SUB(NOW(),INTERVAL 30 DAY),19)  
 ### 创建rhino用户
-`CREATE USER 'rhino'@'%' IDENTIFIED BY 'rhino@34#$';`
-`GRANT ALL PRIVILEGES ON *.* TO 'rhino'@'%' IDENTIFIED BY 'rhino@34#$' WITH GRANT OPTION;`
-`GRANT ALL PRIVILEGES ON *.* TO 'root'@'%' IDENTIFIED BY 'root@34#$' WITH GRANT OPTION;`
-`delete from mysql.user where user='';`
+`CREATE USER 'rhino'@'%' IDENTIFIED BY 'rhino@34#$';`\
+`GRANT ALL PRIVILEGES ON *.* TO 'rhino'@'%' IDENTIFIED BY 'rhino@34#$' WITH GRANT OPTION;`\
+`GRANT ALL PRIVILEGES ON *.* TO 'root'@'%' IDENTIFIED BY 'root@34#$' WITH GRANT OPTION;`\
+`delete from mysql.user where user='';`\
 `flush privileges;`
 ### python调用mysql
 
