@@ -14,4 +14,4 @@ select left(DATE_SUB(NOW(),INTERVAL 30 DAY),19)
 `delete from mysql.user where user='';`\
 `flush privileges;`
 ### python调用mysql
-
+![](https://github.com/zcxyibu/BigData-Ecology/blob/5e2e5e8a41fe74a460fd0d55bd5445309b43c5c2/images/mysql1.png)
