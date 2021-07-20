@@ -17,7 +17,7 @@ select left(DATE_SUB(NOW(),INTERVAL 30 DAY),19)
 ![](https://github.com/zcxyibu/BigData-Ecology/blob/5e2e5e8a41fe74a460fd0d55bd5445309b43c5c2/images/mysql1.png)
 
 ***
-
+## mysql命令
 ### 一、SQL语句之增
 `INSERT INTO 表名 VALUES (值1,....)`\
 向student表中插入一个学生的数据\
