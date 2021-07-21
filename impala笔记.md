@@ -14,5 +14,5 @@ ps -ef | grep statestored | grep -v grep; ps -ef | grep catalogd | grep -v grep
 ### url
 impalad的管理页面      http://ip:25000/  
 statestored的管理页面  http://ip:25010/\
-
+### 命令
 删除impala分区的数据 alter table original.trs_dpi drop partition (day='20190901'，min=48);\
