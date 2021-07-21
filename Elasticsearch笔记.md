@@ -43,4 +43,5 @@ curl -XPUT '10.45.150.102:9200/entity_label?pretty'  -H 'Content-Type: applicati
 mstance_num 一台机器的进程数\
 disovery_zen_minnium_master_nodes  =master个数/2+1  最少有多少个master正常集群才对外正常 防止脑裂\
 di(数据节点数)=磁盘大小/2/内存大小  256g/2/26g=4.9  这台机器最多能有4个di\
-分片数<=磁盘数总和
+分片数<=磁盘数总和\
+![](https://github.com/zcxyibu/BigData-Ecology/blob/81722afa93685d8b4fbb9a7c7e93545cabc36d9e/images/es1.jpg)
