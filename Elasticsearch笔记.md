@@ -24,22 +24,22 @@ curl -XDELETE http://10.45.150.104:9200/index0805 删除索引
 ### 结构
 索引名|条件|刷新秒数|分词器|分片数（随机切成n份存储）|副本|mapping(字段1，字段2....)\
 curl -XPUT '10.45.150.102:9200/entity_label?pretty'  -H 'Content-Type: application/json' -d'{\
-` "mappings" : {`
- `"entity_label" : {`
-        `"properties" : {`
-          `"app_name" : {`
-            `"type" : "text"`
-          `},`
-          `"behavior_label" : {`
-            `"type" : "text"`
-          `},`
-          `"e_id" : {`
-            `"type" : "keyword"`
-          `}`
-        `}`
-      `}`
-    `}`
-`}'`
+` "mappings" : {`  
+ `"entity_label" : {`  
+        `"properties" : {`  
+          `"app_name" : {`  
+            `"type" : "text"`  
+          `},`  
+          `"behavior_label" : {`  
+            `"type" : "text"`  
+          `},`  
+          `"e_id" : {`  
+            `"type" : "keyword"`  
+          `}`  
+        `}`  
+      `}`  
+    `}`  
+`}'`  
 mstance_num 一台机器的进程数\
 disovery_zen_minnium_master_nodes  =master个数/2+1  最少有多少个master正常集群才对外正常 防止脑裂\
 di(数据节点数)=磁盘大小/2/内存大小  256g/2/26g=4.9  这台机器最多能有4个di\
