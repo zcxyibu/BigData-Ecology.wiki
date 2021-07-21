@@ -15,7 +15,22 @@ select left(DATE_SUB(NOW(),INTERVAL 30 DAY),19)
 `flush privileges;`
 ### python调用mysql
 ![](https://github.com/zcxyibu/BigData-Ecology/blob/5e2e5e8a41fe74a460fd0d55bd5445309b43c5c2/images/mysql1.png)\
-修改字符集  alter database hive_rhino character set latin1;
+修改字符集  alter database hive_rhino character set latin1;\
+查询某个字段\
+> SELECT  
+> 	 DISTINCT SUBSTRING(a.AttraValue,LOCATE('"dbName":"oceanautifraud"',a.AttraValue)-2,40)  
+> FROM  
+> 	dme_task_form_prop a;   
+替换字段里的值\
+> UPDATE dme_task_form_prop a,  
+> dme_task_form b  
+> SET a.AttraValue = REPLACE (  
+> a.AttraValue,  
+> '"dbName":"oceanautifraud"',  
+> '"dbName":"oceanautifraud_ceshi"'  
+> )  
+> WHERE  
+> a.FormID = b.FormID  
 
 ***
 ## mysql命令
