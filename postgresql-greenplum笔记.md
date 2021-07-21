@@ -1,16 +1,16 @@
-## postgresql
-### 启动数据库脚本
-/home/pgsql/pgsql/bin/pg_ctl -D /data01/data -l logfile start
-### 关闭数据库脚本
-/home/pgsql/pgsql/bin/pg_ctl -D /data01/data -l logfile stop
-### 重启数据库脚本
-/home/pgsql/pgsql/bin/pg_ctl -D /data01/data -l logfile restart
-### 查看数据库状态脚本
+### postgresql
+启动数据库脚本  
+/home/pgsql/pgsql/bin/pg_ctl -D /data01/data -l logfile start  
+关闭数据库脚本  
+/home/pgsql/pgsql/bin/pg_ctl -D /data01/data -l logfile stop  
+重启数据库脚本  
+/home/pgsql/pgsql/bin/pg_ctl -D /data01/data -l logfile restart  
+查看数据库状态脚本  
 /home/pgsql/pgsql/bin/pg_ctl -D /data01/data -l logfile status
 
 
 ***
-## greenplum  
+### greenplum  
 登录  psql -d postgres -h 10.168.1.128  -p 5432  
 启动 gpstart –a  
 温柔型关闭  gpstop  -a –M fast;  
@@ -19,7 +19,7 @@
 
 
 ***
-## 命令
+### 命令
 psql    --进入数据库   
 \list    --查询库  
 \c test  --进入库  
