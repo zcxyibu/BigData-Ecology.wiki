@@ -15,6 +15,7 @@ select left(DATE_SUB(NOW(),INTERVAL 30 DAY),19)
 `flush privileges;`
 ### python调用mysql
 ![](https://github.com/zcxyibu/BigData-Ecology/blob/5e2e5e8a41fe74a460fd0d55bd5445309b43c5c2/images/mysql1.png)
+修改字符集  alter database hive_rhino character set latin1;
 
 ***
 ## mysql命令
