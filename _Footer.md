@@ -6,7 +6,7 @@ mysql 3306
 impala 21050  
 zookeeper  2181  
 redis 6379  
-nacos 8848 
+nacos 8848   
 gateway 9000  
 
 ***
