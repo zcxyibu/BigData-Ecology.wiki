@@ -30,10 +30,10 @@ jps(DataNode  SecondaryNameNode NameNode)
 ps -ef | grep statestored | grep -v grep; ps -ef | grep catalogd | grep -v grep\
 ps -ef | grep impalad| grep -v grep\
 **yarn**\
-start-yarn.sh
-yarn-daemon.sh start resourcemanager
-http://ip:8088/cluster/nodes
-jps(ResourceManager)
+start-yarn.sh\
+yarn-daemon.sh start resourcemanager\
+http://ip:8088/cluster/nodes\
+jps(ResourceManager)\
 **kafka**\
 bin/kafka-server-start.sh -daemon config/server.properties \
 ps -ef | grep kafka| grep -v grep\
