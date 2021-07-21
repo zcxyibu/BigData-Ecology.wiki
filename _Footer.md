@@ -1,13 +1,13 @@
 ### 端口
-> hdfs 9020
-> yarn 8088   
-> kafka 9092
-> mysql 3306    
-> impala 21050
-> zookeeper  2181
-> redis 6379
-> nacos 8848
-> gateway 9000
+hdfs 9020  
+yarn 8088     
+kafka 9092  
+mysql 3306      
+impala 21050  
+zookeeper  2181  
+redis 6379  
+nacos 8848 
+gateway 9000  
 
 ***
 
