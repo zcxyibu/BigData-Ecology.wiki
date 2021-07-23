@@ -64,6 +64,5 @@ alter table tablename change old列名 new列名 char(2);
 ***
 ### 索引
 显示索引  show index from 表名\
-加索引  alter table 表名 add index 索引名(列名)\
-        create index 索引名 on 表名(列名)\
+加索引  alter table 表名 add index 索引名(列名)、create index 索引名 on 表名(列名)\
 删除索引  drop index 索引名 on 表名
