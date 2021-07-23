@@ -32,6 +32,11 @@ alter database hive_rhino character set latin1;
 > )  
 > WHERE  
 > a.FormID = b.FormID  
+### 导出数据和表结构
+mysqldump -u用户名 -p密码 数据库名 > 数据库名.sql
+### 导入
+mysql>source /home/abc/abc.sql;
+mysql -u用户名 -p密码 数据库名 < 数据库名.sql
 
 ***
 ## mysql命令
