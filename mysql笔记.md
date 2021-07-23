@@ -19,16 +19,16 @@ select left(DATE_SUB(NOW(),INTERVAL 30 DAY),19)
 alter database hive_rhino character set latin1;
 ### 查询某个字段
 > SELECT  
-> 	 DISTINCT SUBSTRING(a.AttraValue,LOCATE('"dbName":"oceanautifraud"',a.AttraValue)-2,40)  
+> 	 DISTINCT SUBSTRING(a.列名,LOCATE('字段',a.列名)-2,40)  
 > FROM  
 > 	dme_task_form_prop a;   
 ### 替换字段里的值
 > UPDATE dme_task_form_prop a,  
 > dme_task_form b  
-> SET a.AttraValue = REPLACE (  
-> a.AttraValue,  
-> '"dbName":"oceanautifraud"',  
-> '"dbName":"oceanautifraud_ceshi"'  
+> SET a.列名= REPLACE (  
+> a.列名,  
+> 'old字段',  
+> 'new字段'  
 > )  
 > WHERE  
 > a.FormID = b.FormID  
