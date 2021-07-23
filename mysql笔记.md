@@ -37,7 +37,10 @@ mysqldump -u用户名 -p密码 数据库名 > 数据库名.sql
 ### 导入
 mysql>source /home/abc/abc.sql;
 mysql -u用户名 -p密码 数据库名 < 数据库名.sql
-
+### 修改表名
+alter table oldname rename to newname;
+### 修改列名
+alter table tablename change old列名 new列名 char(2);
 ***
 ## mysql命令
 ### 一、SQL语句之增
@@ -55,4 +58,5 @@ mysql -u用户名 -p密码 数据库名 < 数据库名.sql
 `update student set age =21 where ID=140010;`
 ### 四、SQL语句之查
 `SELECT 列名称 FROM 表名称`\
-`SELECT * FROM 表名称`
+`SELECT * FROM 表名称`\
+在查询语句前加explain可查看查询详情
