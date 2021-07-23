@@ -60,3 +60,10 @@ alter table tablename change old列名 new列名 char(2);
 `SELECT 列名称 FROM 表名称`\
 `SELECT * FROM 表名称`\
 在查询语句前加explain可查看查询详情
+
+***
+### 索引
+显示索引  show index from 表名\
+加索引  alter table 表名 add index 索引名(列名)\
+        create index 索引名 on 表名(列名)\
+删除索引  drop index 索引名 on 表名
